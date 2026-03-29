@@ -9,6 +9,40 @@ The project was built as part of a coursework assignment and demonstrates modern
 
 ---
 
+## ⚙️ Setup Instructions
+
+### 1. Clone the repository
+
+```bash
+git clone <repo-url>
+cd Countries-Explorer-App
+```
+
+### 2. Create environment file
+
+Create `.env.local` in the root:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_anon_key
+```
+
+---
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the app
+
+```bash
+npm run dev
+```
+
+---
+
 ## Features
 
 * - Browse all countries
@@ -61,40 +95,6 @@ User sessions are handled automatically by Supabase.
 * `country_name`
 * `country_data`
 * `created_at`
-
----
-
-## ⚙️ Setup Instructions
-
-### 1. Clone the repository
-
-```bash
-git clone <repo-url>
-cd project-name
-```
-
-### 2. Install dependencies
-
-```bash
-npm install
-```
-
-### 3. Create environment file
-
-Create `.env.local` in the root:
-
-```env
-VITE_SUPABASE_URL=your_supabase_url
-VITE_SUPABASE_ANON_KEY=your_anon_key
-```
-
----
-
-### 4. Run the app
-
-```bash
-npm run dev
-```
 
 ---
 
@@ -159,13 +159,6 @@ This project demonstrates:
 
 ---
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
-
----
 
 ## Included routes
 - `/` home
