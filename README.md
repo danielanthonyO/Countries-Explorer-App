@@ -15,7 +15,7 @@ The project was built as part of a coursework assignment and demonstrates modern
 
 ```bash
 git clone <repo-url>
-cd Countries-Explorer-App
+cd countries-explorer-app
 ```
 
 ### 2. Create environment file
